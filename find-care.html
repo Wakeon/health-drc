@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find Health Care in the DRC | Afya Congo</title>
+  <meta name="description" content="Find hospitals, health centers and community health workers in Kinshasa, Kongo Central, Kasai, Katanga, North Kivu, South Kivu and other provinces of the DRC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🌿 Afya Congo</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="site-navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="health-challenges.html">Health Challenges</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="prevention-guide.html">Prevention Guide</a></li>
+        <li><a href="find-care.html" class="active">Find Care</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <h1>Find Care Near You</h1>
+    <p>Search for health centers, hospitals and community health workers in your area.</p>
+  </header>
+
+  <!-- SEARCH FORM -->
+  <section class="section">
+    <div class="container">
+      <form id="search-form" class="search-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="province">Province</label>
+            <select id="province" name="province" required>
+              <option value="">Select a province</option>
+              <option>Kinshasa</option>
+              <option>Kongo Central</option>
+              <option>Kasai</option>
+              <option>Katanga</option>
+              <option>North Kivu</option>
+              <option>South Kivu</option>
+              <option>Ituri</option>
+              <option>Tshopo</option>
+              <option>Equateur</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="care-type">Type of Care</label>
+            <select id="care-type" name="care-type">
+              <option value="">Select type of care</option>
+              <option>General care</option>
+              <option>Maternal care</option>
+              <option>Child care</option>
+              <option>Mental health</option>
+              <option>HIV and TB</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">🔍 Search</button>
+        </div>
+        <div id="search-error" class="form-error" style="display:none">Please select at least a province to search.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- RESULTS SECTION -->
+  <section class="section">
+    <div class="container">
+      <div id="results-section" style="display:none">
+        <h2 class="section-title">Sample Health Facilities</h2>
+        <p class="results-note">These clearly marked sample entries are for demonstration only. Contact local health authorities for a complete list.</p>
+        <p id="no-results" class="results-note" role="status" hidden></p>
+        <div class="card-grid">
+
+          <!-- Card 1 -->
+          <div class="directory-card" data-province="Kinshasa" data-services="General care, Maternal care, Child care">
+            <span class="sample-label">Sample listing</span>
+            <h3>Lisanga Community Health Center</h3>
+            <p><strong>📍 Kinshasa</strong><br>General care, Maternal care, Child care</p>
+            <p>🕐 Mon–Sat: 7:00 AM – 6:00 PM</p>
+            <a href="tel:+243812345001" class="btn btn-primary btn-sm">📞 Call</a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="directory-card" data-province="Kongo Central" data-services="General care, Maternal care">
+            <span class="sample-label">Sample listing</span>
+            <h3>Matadi General Referral Hospital</h3>
+            <p><strong>📍 Kongo Central</strong><br>General care, Surgery, Maternal care</p>
+            <p>🕐 Open 24 hours, 7 days a week</p>
+            <a href="tel:+243812345002" class="btn btn-primary btn-sm">📞 Call</a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="directory-card" data-province="North Kivu" data-services="General care, HIV and TB, Mental health">
+            <span class="sample-label">Sample listing</span>
+            <h3>Goma Hope Clinic</h3>
+            <p><strong>📍 North Kivu</strong><br>General care, HIV and TB, Mental health</p>
+            <p>🕐 Mon–Fri: 8:00 AM – 5:00 PM</p>
+            <a href="tel:+243812345003" class="btn btn-primary btn-sm">📞 Call</a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="directory-card" data-province="Katanga" data-services="Maternal care, Child care">
+            <span class="sample-label">Sample listing</span>
+            <h3>Lubumbashi Maternity Medical Center</h3>
+            <p><strong>📍 Katanga</strong><br>Maternal care, Child care, Vaccination</p>
+            <p>🕐 Mon–Sat: 7:30 AM – 6:30 PM</p>
+            <a href="tel:+243812345004" class="btn btn-primary btn-sm">📞 Call</a>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="directory-card" data-province="South Kivu" data-services="General care, Child care">
+            <span class="sample-label">Sample listing</span>
+            <h3>Bukavu Community Dispensary</h3>
+            <p><strong>📍 South Kivu</strong><br>General care, Child care, Nutrition</p>
+            <p>🕐 Mon–Sat: 8:00 AM – 4:00 PM</p>
+            <a href="tel:+243812345005" class="btn btn-primary btn-sm">📞 Call</a>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="directory-card" data-province="Equateur" data-services="General care, Child care">
+            <span class="sample-label">Sample listing</span>
+            <h3>Mbandaka Health Post</h3>
+            <p><strong>📍 Equateur</strong><br>General care, Malaria treatment, Vaccination</p>
+            <p>🕐 Mon–Fri: 7:00 AM – 3:00 PM</p>
+            <a href="tel:+243812345006" class="btn btn-primary btn-sm">📞 Call</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIP -->
+  <section class="section">
+    <div class="container">
+      <div class="note-box">
+        💡 Ask your local health center about free or low-cost services. Many facilities offer subsidized care for children under five and pregnant women.
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-logo">🌿 Afya Congo</p>
+      <p class="footer-tagline">Healthy communities, strong Congo.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a> |
+        <a href="health-challenges.html">Health Challenges</a> |
+        <a href="solutions.html">Solutions</a> |
+        <a href="prevention-guide.html">Prevention Guide</a> |
+        <a href="find-care.html">Find Care</a> |
+        <a href="get-involved.html">Get Involved</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="about.html">About Us</a>
+      </nav>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">📘 Facebook</a>
+        <a href="#" aria-label="Twitter">🐦 Twitter</a>
+        <a href="#" aria-label="Instagram">📷 Instagram</a>
+        <a href="#" aria-label="YouTube">▶️ YouTube</a>
+      </div>
+      <p class="footer-copy">© 2026 Afya Congo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

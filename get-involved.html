@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Involved | Afya Congo</title>
+  <meta name="description" content="Join the Afya Congo movement. Volunteer, donate or partner with us to improve health in the DRC and support Congolese communities worldwide.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🌿 Afya Congo</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="site-navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="health-challenges.html">Health Challenges</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="prevention-guide.html">Prevention Guide</a></li>
+        <li><a href="find-care.html">Find Care</a></li>
+        <li><a href="get-involved.html" class="active">Get Involved</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <h1>Join the Movement</h1>
+    <p>Whether you live in the DRC or abroad, you can help.</p>
+  </header>
+
+  <main>
+
+    <!-- INVOLVEMENT CARDS -->
+    <section class="section">
+      <div class="container">
+        <div class="card-grid">
+
+          <div class="card">
+            <div class="card-icon">🙋</div>
+            <h3>Volunteer</h3>
+            <p>Become a community health ambassador and share prevention tips in your neighborhood.</p>
+            <a href="#volunteer-form" class="btn btn-primary btn-sm">Sign Up</a>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">💛</div>
+            <h3>Donate</h3>
+            <p>Your gift helps provide mosquito nets, clean water kits and mobile clinic visits.</p>
+            <a href="contact.html" class="btn btn-primary btn-sm">Ask About Donating</a>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🤝</div>
+            <h3>Partner</h3>
+            <p>Hospitals, NGOs and businesses can work with us on health programs.</p>
+            <a href="contact.html" class="btn btn-primary btn-sm">Contact Us</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT COUNTER -->
+    <section class="section" style="background-color: var(--light, #F0F7F4);">
+      <div class="container">
+        <h2 class="section-title">Our Impact So Far</h2>
+        <div class="impact-counter">
+          <div class="impact-stat">
+            <span class="impact-number" data-target="12500">0</span>
+            <span class="impact-label">Families reached</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number" data-target="8300">0</span>
+            <span class="impact-label">Nets distributed</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number" data-target="340">0</span>
+            <span class="impact-label">Volunteers</span>
+          </div>
+          <div class="impact-stat">
+            <span class="impact-number" data-target="620">0</span>
+            <span class="impact-label">Health talks held</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOLUNTEER SIGN-UP FORM -->
+    <section class="section" id="volunteer-form-section">
+      <div class="container">
+        <h2 class="section-title">Volunteer Sign-Up</h2>
+        <p style="text-align:center; margin-bottom: 2rem;">Fill out the form below and we will get in touch with you.</p>
+        <form id="volunteer-form" class="form-card" novalidate>
+          <div class="form-group">
+            <label for="vol-name">Full Name *</label>
+            <input type="text" id="vol-name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="vol-email">Email Address *</label>
+            <input type="email" id="vol-email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="vol-country">Country *</label>
+            <input type="text" id="vol-country" name="country" placeholder="Your country of residence" required>
+          </div>
+          <div class="form-group">
+            <label for="vol-help">How do you want to help? *</label>
+            <select id="vol-help" name="help" required>
+              <option value="">Select an option</option>
+              <option>Community health ambassador (in-person)</option>
+              <option>Fundraising and awareness (diaspora)</option>
+              <option>Social media and communications</option>
+              <option>Medical professional volunteer</option>
+              <option>Organizational and event support</option>
+            </select>
+          </div>
+          <div id="volunteer-error" class="form-error" style="display:none">Please fill in all required fields.</div>
+          <div id="volunteer-success" class="form-success" style="display:none">Thank you! We will be in touch soon.</div>
+          <button type="submit" class="btn btn-primary">Join Now 🙌</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-logo">🌿 Afya Congo</p>
+      <p class="footer-tagline">Healthy communities, strong Congo.</p>
+      <nav class="footer-nav"><a href="index.html">Home</a> | <a href="health-challenges.html">Health Challenges</a> | <a href="solutions.html">Solutions</a> | <a href="prevention-guide.html">Prevention Guide</a> | <a href="find-care.html">Find Care</a> | <a href="get-involved.html">Get Involved</a> | <a href="contact.html">Contact</a> | <a href="about.html">About Us</a></nav>
+      <div class="social-icons"><a href="#" aria-label="Facebook">📘 Facebook</a> <a href="#" aria-label="Twitter">🐦 Twitter</a> <a href="#" aria-label="Instagram">📷 Instagram</a> <a href="#" aria-label="YouTube">▶️ YouTube</a></div>
+      <p class="footer-copy">© 2026 Afya Congo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

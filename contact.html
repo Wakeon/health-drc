@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Afya Congo | Get in Touch</title>
+  <meta name="description" content="Contact the Afya Congo team. Send a message, find our email and phone, or read our frequently asked questions about health information and volunteering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">🌿 Afya Congo</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="site-navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="health-challenges.html">Health Challenges</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="prevention-guide.html">Prevention Guide</a></li>
+        <li><a href="find-care.html">Find Care</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <h1>Contact Us</h1>
+    <p>Have a question or want to partner with us? Send us a message and we will reply within three business days.</p>
+  </header>
+
+  <!-- CONTACT FORM + INFO -->
+  <section class="section">
+    <div class="container contact-layout">
+
+      <!-- LEFT: FORM -->
+      <div class="contact-form-col">
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="c-name">Your Name *</label>
+            <input type="text" id="c-name" name="name" placeholder="Full name" required />
+          </div>
+          <div class="form-group">
+            <label for="c-email">Email Address *</label>
+            <input type="email" id="c-email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="c-subject">Subject *</label>
+            <input type="text" id="c-subject" name="subject" placeholder="What is this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="c-message">Message *</label>
+            <textarea id="c-message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <div id="contact-error" class="form-error" style="display:none">Please fill in all required fields.</div>
+          <div id="contact-success" class="form-success" style="display:none">Thank you! We will reply within three business days.</div>
+          <button type="submit" class="btn btn-primary">Send Message ✉️</button>
+        </form>
+      </div>
+
+      <!-- RIGHT: CONTACT INFO -->
+      <div class="contact-info">
+        <h3>Reach Us Directly</h3>
+        <ul class="contact-details">
+          <li>📧 <a href="mailto:info@afyacongo.org">info@afyacongo.org</a></li>
+          <li>📞 <a href="tel:+243800000001">+243 800 000 001</a></li>
+          <li>📍 123 Health Avenue, Kinshasa, DRC</li>
+        </ul>
+
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#">📘 Facebook</a>
+          <a href="#">🐦 Twitter</a>
+          <a href="#">📷 Instagram</a>
+          <a href="#">▶️ YouTube</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" style="background: var(--bg-light, #F3FAF7);">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">Is the information on this site free?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer" id="faq-answer-1"><p>Yes, all health guides are free to read and share.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">Can I volunteer from abroad?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer" id="faq-answer-2"><p>Yes, diaspora members can help through fundraising and awareness campaigns.</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">Does this site give medical advice?<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="faq-answer" id="faq-answer-3"><p>No, it offers general education and cannot replace a doctor.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-logo">🌿 Afya Congo</p>
+      <p class="footer-tagline">Healthy communities, strong Congo.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a> |
+        <a href="health-challenges.html">Health Challenges</a> |
+        <a href="solutions.html">Solutions</a> |
+        <a href="prevention-guide.html">Prevention Guide</a> |
+        <a href="find-care.html">Find Care</a> |
+        <a href="get-involved.html">Get Involved</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="about.html">About Us</a>
+      </nav>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">📘 Facebook</a>
+        <a href="#" aria-label="Twitter">🐦 Twitter</a>
+        <a href="#" aria-label="Instagram">📷 Instagram</a>
+        <a href="#" aria-label="YouTube">▶️ YouTube</a>
+      </div>
+      <p class="footer-copy">© 2026 Afya Congo. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
